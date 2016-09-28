@@ -8,12 +8,12 @@ https://github.com/optimsoc/
 ** ? Integration with Custom Tools Plugin
 
 * Build flow:
-** https://github.com/optimsoc/sources/blob/master/.travis.yml
-** Example for FuseSoC: https://github.com/optimsoc/sources/blob/master/examples/fpga/nexys4ddr/compute_tile/compute_tile_nexys4ddr.core
-** FuseSoC is a patched version, need to address it
+ * https://github.com/optimsoc/sources/blob/master/.travis.yml
+ * Example for FuseSoC: https://github.com/optimsoc/sources/blob/master/examples/fpga/nexys4ddr/compute_tile/compute_tile_nexys4ddr.core
+ * FuseSoC is a patched version, need to address it
 
 Added value:
 * Get runs on FPGAs 
 * Reporting. 
-** Currently no standard outputs, but we could use Log Parser Plugin
-** Phillip would be interested to get reporting in Jenkins. JUnit is a bit complex, TAP could be a workaround: http://testanything.org/ 
+ * Currently no standard outputs, but we could use Log Parser Plugin
+ * Phillip would be interested to get reporting in Jenkins. JUnit is a bit complex, TAP could be a workaround: http://testanything.org/ 
