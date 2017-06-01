@@ -38,3 +38,30 @@ Alternatively, you can install a whole bundle of tools in fixed common versions 
 ```sh
 lcci tools install 2017.1
 ```
+# Register an agent
+
+Currently, this is a manual step. Please get in touch with us at dev@lists.librecores.org
+
+You will receive an agent-id and its secret.
+
+# Configuring and starting an agent
+
+Update your configuration at `/etc/lcci.yml`:
+
+```yaml
+agents:
+  <agent-name>:
+    type: modules
+    agent-id: <agent-id>
+    agent-secret: <agent-secret>
+```
+
+This creates the default agent type and you can set the name freely (we suggest using the agent-id for now).
+
+Now you can launch the agent:
+
+```sh
+lcci agent start <agent-name>
+```
+
+Done!
