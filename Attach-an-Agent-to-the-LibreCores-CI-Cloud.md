@@ -21,3 +21,20 @@ main:
 volumes:
   /tools: /path/to/your/tools
 ```
+Next you can run the `lcci` tool for the first time to list all available tools
+
+```sh
+lcci tools list
+```
+
+You can now either install individual tools in a specific version, e.g.,
+
+```sh
+lcci tools install verilator:3.902
+```
+
+Alternatively, you can install a whole bundle of tools in fixed common versions needed to fulfill a certain LibreCores CI release level:
+
+```sh
+lcci tools install 2017.1
+```
